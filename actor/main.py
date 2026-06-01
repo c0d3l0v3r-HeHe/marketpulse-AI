@@ -1,14 +1,3 @@
-# ═══════════════════════════════════════════════════════
-# CREDIT COST GUIDE (you have $100 credits)
-# ─────────────────────────────────────────────────────
-# Testing (max_results=5)  → ~$0.02 per run  ✅ Use this
-# Small demo (results=10)  → ~$0.05 per run  ✅ Safe
-# Full demo  (results=20)  → ~$0.10 per run  ✅ Fine
-# Large run  (results=50)  → ~$0.25 per run  ⚠️ Only for final
-#
-# Bottom line: with $100 credits you can run 500+ full demos!
-# ═══════════════════════════════════════════════════════
-
 """
 MarketPulse AI - Apify Actor
 Tracks competitors, monitors prices, and generates market intelligence reports
